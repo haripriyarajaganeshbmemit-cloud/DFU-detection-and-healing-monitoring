@@ -1,0 +1,6 @@
+# NEVER commit this folder -- it holds your email password / secrets.
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
